@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@types/node": "26.6.1",
-    "rolldown": "^1.2.8",
+    "rolldown": "^1.6.0",
     "typescript": "^7.0.2"
   }
 }
